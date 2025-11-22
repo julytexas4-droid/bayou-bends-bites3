@@ -1,0 +1,210 @@
+/* General styles */
+/* Resize Access Point and Gallery Photos */
+.spot-photo {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+    border-radius: 8px;
+}
+
+.section-image {
+    width: 100%;
+    max-width: 700px;
+    display: block;
+    margin: 15px auto;
+    border-radius: 8px;
+}
+
+.species-calendar {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.species-calendar th {
+    background-color: #00796b;
+    color: white;
+    padding: 8px;
+}
+
+.species-calendar td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+
+<section id="gallery" class="gallery-section">
+    <h2 class="section-heading">Photo Gallery & Community Catch Reports</h2>
+    ...
+</section>
+<section id="resources" class="resources-section">
+    <h2 class="section-heading">Resources</h2>
+    ...
+</section>
+
+/* Make all section headings the same size */
+.section-heading {
+    font-size: 28px;      /* adjust this number if you want smaller/larger */
+    color: #2e8b8b;       /* your green/teal */
+    margin-top: 40px;
+}
+
+/* Make sub-headings inside sections uniform */
+section h3 {
+    font-size: 20px;
+    font-weight: bold;
+    color: #000;          /* black */
+}
+
+/* Make normal text clean and consistent */
+section p,
+section ul li {
+    font-size: 16px;      /* matches rest of site */
+    line-height: 1.5;
+    color: #000;
+}
+
+/* Section Headings */
+.section-heading {
+    color: #2e8b8b; /* green/teal */
+}
+
+/* Make all text under sections black */
+section ul li,
+section p,
+section h3 {
+    color: #000;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #006d5b;
+    color: #ffffff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+section {
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+h2 {
+    color: #006d5b;
+}
+
+img, video {
+    max-width: 100%;
+    height: auto;
+    margin: 10px 0;
+}
+
+button.hotspot {
+    margin: 5px;
+    padding: 10px 15px;
+    background-color: #00a896;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button.hotspot:hover {
+    background-color: #007f66;
+}
+
+footer {
+    background-color: #006d5b;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px 0;
+}
+/* Headings green */
+.section-heading {
+    color: #2e8b8b;
+    font-size: 28px;
+    margin-top: 40px;
+    margin-bottom: 10px;
+}
+
+/* All text inside sections should be black */
+.content-section p,
+.content-section li,
+.content-section h3,
+.content-section label {
+    color: #000 !important;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Subheadings normal & bold */
+.content-section h3 {
+    font-weight: bold;
+    margin-top: 20px;
+}
+.hotspot-buttons button {
+    background-color: #2e8b8b;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    margin: 5px;
+    cursor: pointer;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.hotspot-buttons button:hover {
+    background-color: #256f6f;
+}
+
+.spot-box {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f2f2f2;
+    border-radius: 6px;
+    font-size: 16px;
+} 
+/* FORCE resize for all spot images */
+.spot-photo {
+    width: 90% !important;
+    max-width: 350px !important;
+    height: auto !important;
+    display: block;
+    margin: 15px auto;
+    border-radius: 8px;
+    object-fit: cover;
+}
+.gear-img {
+    max-width: 350px;
+    width: 100%;
+    border-radius: 6px;
+    margin: 10px 0;
+    display: block;
+}
+

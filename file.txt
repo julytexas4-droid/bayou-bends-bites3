@@ -1,0 +1,13 @@
+bayou-bends-bites/
+│
+├─ index.html
+├─ style.css
+├─ script.js
+├─ images/
+│    ├─ placeholder_species.jpg
+│    ├─ placeholder_gear.jpg
+│    ├─ placeholder_catch1.jpg
+│    ├─ placeholder_catch2.jpg
+│    ├─ map_placeholder.jpg
+├─ videos/
+│    └─ placeholder_tutorial.mp4
